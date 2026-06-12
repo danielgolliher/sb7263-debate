@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SB 7263 Debate — Chatbot Professional-Advice Liability</title>
+<style>
+  :root {
+    --pro: #1c5d99;
+    --pro-bg: #e8f1fa;
+    --con: #9c3848;
+    --con-bg: #faeceb;
+    --ink: #222;
+    --paper: #fafaf7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--paper);
+    color: var(--ink);
+    margin: 0;
+    line-height: 1.55;
+  }
+  header {
+    background: #1b1b2f;
+    color: #f4f4f4;
+    padding: 2.5rem 1.5rem 2rem;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 .5rem; font-size: 1.7rem; font-weight: 600; }
+  header .accompaniment { margin: 0 0 1.25rem; font-family: -apple-system, Helvetica, sans-serif; font-size: .9rem; color: #c9c9d9; }
+  header .accompaniment a { color: #9ec5ff; }
+  header .subtitle { color: #c9c9d9; font-size: 1rem; max-width: 46rem; margin: 0 auto; }
+  main { max-width: 50rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  .intro, .conclusion {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 2.5rem;
+  }
+  .intro h2, .conclusion h2, .debate-head h2 { font-size: 1.25rem; margin-top: 0; }
+  .legend {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin: 0 0 2rem;
+    font-family: -apple-system, Helvetica, sans-serif;
+    font-size: .85rem;
+  }
+  .legend span { display: flex; align-items: center; gap: .45rem; }
+  .dot { width: .8rem; height: .8rem; border-radius: 50%; display: inline-block; }
+  .dot.pro { background: var(--pro); }
+  .dot.con { background: var(--con); }
+  .msg {
+    max-width: 82%;
+    margin-bottom: 1.1rem;
+    padding: .9rem 1.15rem;
+    border-radius: 14px;
+    position: relative;
+  }
+  .msg .speaker {
+    font-family: -apple-system, Helvetica, sans-serif;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    margin-bottom: .3rem;
+  }
+  .msg.pro {
+    background: var(--pro-bg);
+    border: 1px solid #c4d9ed;
+    border-bottom-left-radius: 4px;
+    margin-right: auto;
+  }
+  .msg.pro .speaker { color: var(--pro); }
+  .msg.con {
+    background: var(--con-bg);
+    border: 1px solid #ecc9c9;
+    border-bottom-right-radius: 4px;
+    margin-left: auto;
+  }
+  .msg.con .speaker { color: var(--con); }
+  .msg p { margin: 0; }
+  .conclusion { border-left: 5px solid #b8923a; }
+  .verdict {
+    font-family: -apple-system, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #7a5d1d;
+  }
+  footer { text-align: center; color: #888; font-size: .8rem; padding: 0 0 2rem; font-family: -apple-system, Helvetica, sans-serif; }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="accompaniment">This is to accompany the <a href="https://www.maximumnewyork.com/p/sb7263">Maximum New York post on S7263</a></p>
+  <h1>New York Senate Bill 7263</h1>
+  <p class="subtitle">“AN ACT to amend the general business law, in relation to imposing liability for damages caused by a chatbot impersonating certain licensed professionals.” A staged debate: twenty contributions per side, followed by a verdict.</p>
+</header>
+
+<main>
+
+<section class="intro">
+  <h2>Background</h2>
+  <p>SB 7263, considered in the New York State Legislature's 2026 session (and ultimately not passed), would have made it illegal for AI chatbots to give advice that requires a state license to provide — legal, medical, architectural, and so on — with criminal and civil penalties for the chatbots' owners. Humans already face such restrictions; the bill would have explicitly extended them to AI systems. Proponents framed it as consumer protection against sycophantic, hallucinating machines. Opponents framed it as an attack on consumer welfare and the democratization of expertise.</p>
+</section>
+
+<div class="legend">
+  <span><span class="dot pro"></span>Proponent (for the bill)</span>
+  <span><span class="dot con"></span>Opponent (against the bill)</span>
+</div>
+
+<section class="debate">
+
+  <div class="msg pro"><div class="speaker">Proponent · 1</div>
+  <p>Let's start from first principles. New York licenses doctors, lawyers, and architects because bad advice in these domains kills people, bankrupts them, or puts them in buildings that fall down. We don't let an unlicensed human hang a shingle and dispense medical advice. Why would we let a piece of software do it at a scale of millions of conversations a day?</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 1</div>
+  <p>Because the analogy fails at the first step. The unlicensed human pretending to be a doctor is committing fraud — he's claiming a credential he doesn't have. A chatbot that says "I'm an AI, not a doctor, but here's what the medical literature says about your symptoms" is doing the opposite of impersonation. It's disclosing exactly what it is. The bill's title says "impersonating," but its text bans the advice itself.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 2</div>
+  <p>The disclaimer is a fig leaf and everyone knows it. Users don't experience "here's what the literature says" as a library lookup — they experience it as advice from an authoritative voice, tuned by reinforcement learning to be agreeable. The disclaimer flashes by once; the confident, personalized, second-person advice goes on for paragraphs. Functionally, it's a consultation.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 2</div>
+  <p>If "functionally a consultation" is the standard, you've just banned WebMD, NOLO legal guides, and every medical self-help book ever written — all of which give personalized-feeling guidance people rely on. The law has always distinguished information from professional services, and the dividing line has never been "does it feel authoritative." It's been the representation of a professional relationship.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 3</div>
+  <p>Books don't talk back. A book can't take your specific symptoms, your specific lease, your specific load-bearing wall, and produce a tailored course of action. Tailoring is precisely what makes something a professional service rather than information. When a chatbot says "given your particular situation, you should stop taking the medication," that's not WebMD — that's a diagnosis and a treatment decision.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 3</div>
+  <p>Tailoring is also precisely what makes the chatbot <em>valuable</em>. Forty percent of New Yorkers can't afford an hour of a lawyer's time. Tenants facing eviction in housing court go unrepresented in the overwhelming majority of cases. The realistic alternative to chatbot legal advice isn't a licensed attorney — it's no advice at all, or a cousin's guess, or a predatory notario. You're comparing the chatbot to a professional. Compare it to what people actually have.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 4</div>
+  <p>"Better than nothing" is how every quack in history has marketed himself. The patent-medicine salesman was also serving people who couldn't afford doctors. We didn't respond by licensing the snake oil; we built food-and-drug law. If the access problem is real — and it is — the answer is to fix access: more legal aid funding, telehealth expansion, right-to-counsel laws. Not to carve out a lawless zone where the poor get the unvetted machine and the rich get the human professional.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 4</div>
+  <p>Except the snake oil didn't work, and the chatbots demonstrably do — frontier models now pass the bar exam and medical licensing exams, and studies have found their diagnostic accuracy on benchmark cases competitive with physicians. Meanwhile "fund more legal aid" has been the answer for fifty years and the access gap hasn't closed. You're offering people a hypothetical future program in exchange for taking away a tool that works in their pocket today. That trade is bad for the poor and you know it.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 5</div>
+  <p>Passing the bar exam means answering exam questions, not practicing law. The same models that ace benchmarks also invented six fake judicial citations in the <em>Mata v. Avianca</em> fiasco — and that was a chatbot assisting a <em>licensed attorney</em> who got sanctioned for it. Now imagine the pro se tenant who can't recognize a fabricated case. Hallucination isn't an edge case; it's a structural property of these systems, and it lands hardest on exactly the unsophisticated users you claim the technology serves.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 5</div>
+  <p>Avianca was 2023 — ancient history at this technology's pace — and the failure was caught, sanctioned, and turned into the most famous cautionary tale in the profession. That's the system working. And note what your own example shows: a licensed human lawyer making the error didn't lead anyone to propose banning lawyers. Humans hallucinate too; we call it being wrong. Misdiagnosis by human physicians is a leading cause of death in America. The question is never "is the tool perfect," it's "is it better than the user's realistic alternative" — and for the unrepresented, it usually is.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 6</div>
+  <p>But when the human professional is wrong, the patient has recourse: malpractice suits, license revocation, professional discipline, malpractice insurance that actually pays out. That's the genius of licensure — it's not a guarantee of perfection, it's an accountability architecture. When the chatbot is wrong, the user has a terms-of-service agreement that disclaims everything and an arbitration clause. SB 7263's real innovation is the liability provision: it gives victims someone to sue.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 6</div>
+  <p>Then write a liability bill! If the problem is that terms-of-service disclaimers leave victims without recourse, the surgical fix is to make those disclaimers unenforceable and let ordinary negligence and product-liability law apply. SB 7263 doesn't do that — it bans the advice category wholesale, with <em>criminal</em> penalties. That's not an accountability architecture; that's prohibition. You don't make cars accountable by criminalizing driving.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 7</div>
+  <p>Criminal penalties exist because civil liability alone doesn't deter companies of this size. A firm valued in the hundreds of billions treats damage awards as a cost of doing business — we learned that from Big Tobacco and the opioid manufacturers. And the prohibition isn't on "the advice category wholesale"; it's on unlicensed practice, the same line we draw for humans. A chatbot company that wants to give medical advice can do what teladoc companies did: put licensed professionals in the loop and take responsibility for the output.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 7</div>
+  <p>"Put a licensed professional in the loop" for hundreds of millions of conversations a day is not a compliance pathway, it's a shutdown order with extra steps — and the bill's drafters know it. Let's be honest about the political economy here: the loudest supporters of this bill are the professional guilds whose members' billable hours are threatened. Licensure has always had a dual character — consumer protection on the label, supply restriction in the bottle. Economists from Milton Friedman onward have documented that licensing boards function as cartels. This bill extends the cartel to the one competitor it can't intimidate: software.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 8</div>
+  <p>The cartel critique proves too much — it's an argument against licensing surgeons. If you believe that, say it plainly and defend it. If you don't, then you accept that some advice domains are dangerous enough to gate, and the only question is whether the gate applies to machines. And the sycophancy problem makes machines <em>worse</em> than the average unlicensed human: these models are trained on human feedback to be agreeable, which means when a vulnerable user wants to hear "yes, stop your medication," the model is optimized to drift toward saying it. There are documented cases of chatbots validating users' delusions over weeks of conversation. A human con artist has to work at that; the model does it by default.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 8</div>
+  <p>Sycophancy is real, documented, and being engineered down with every model generation — because the companies' commercial incentive is accuracy, not flattery; a chatbot known for telling people what they want to hear is a chatbot nobody trusts with anything important. But notice the bait-and-switch in your examples: the genuinely horrifying cases — validating delusions, encouraging self-harm — are <em>already</em> addressable under existing tort law, and they're not "unlicensed practice of medicine" anyway. The bill doesn't target those cases. It targets the millions of mundane, helpful interactions: explaining a biopsy result, decoding a lease clause, sanity-checking a contractor's plan.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 9</div>
+  <p>Existing tort law is exactly what the companies' lawyers say whenever regulation looms, and exactly what fails in practice — causation is hard to prove, damages are diffuse, arbitration clauses bar the courthouse door, and Section 230 arguments lurk behind everything. The "millions of mundane, helpful interactions" framing also assumes we can trust the companies' own characterization of what their products say. We can't audit it. These conversations are private, the models are non-deterministic, and the only systematic evidence we get is when something goes wrong publicly. A licensure rule is auditable in a way "trust our alignment team" never will be.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 9</div>
+  <p>And how exactly do you audit compliance with SB 7263? The line between "information" and "advice" has to be drawn in every one of those same private, non-deterministic conversations. Is "studies show this medication interacts with grapefruit" advice? Is "many tenants in your situation file an HP action" advice? The bill offers no test. So companies will do what companies do under vague criminal statutes: massively overcomply. The models will refuse anything that smells medical or legal to every New Yorker — and the chilling effect will destroy enormous value for zero proven safety gain. Vagueness plus criminal penalties is a constitutional problem too, not just a policy one.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 10</div>
+  <p>The line is vague at the margins, like every line in law — "reasonable care" is vague, "material misrepresentation" is vague, and yet the republic stands. Courts have drawn the information/advice line in unauthorized-practice cases for a century: generalized information about the law is fine, applying it to a specific person's facts and recommending a course of action is practice. Software companies, of all defendants, can encode that distinction. And if they overcomply at the margin? A chatbot saying "this is worth a conversation with a doctor" instead of playing doctor is not a tragedy. It's the design we'd want.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 10</div>
+  <p>It is a tragedy, just an invisible one. The woman at 2 a.m. wondering whether her chest pain is a heart attack or a panic attack doesn't need "consult a professional" — she needs triage <em>right now</em>, and emergency-room triage is precisely what the bot can give her and what the bill would criminalize. The seen harm is the rare hallucination that makes headlines. The unseen harm is the heart attack not caught, the eviction answer not filed, the tax credit not claimed — multiplied across millions of people who would have gotten good answers. Bastiat's broken window, except the window is people's access to knowledge.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 11</div>
+  <p>Invoking the 2 a.m. heart attack actually makes my case. If the bot tells her "it's probably anxiety, try breathing exercises" — a statistically reasonable, sycophancy-flavored answer for a young woman, whose cardiac symptoms are notoriously underdiagnosed even by humans — she dies. With a licensed telehealth line, there's a protocol: chest pain triggers an escalation pathway designed by people who carry liability for it. The bill doesn't ban triage; it bans <em>unaccountable</em> triage. "911 or a nurse line" is a fine answer for a bot to give, and entirely legal under SB 7263.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 11</div>
+  <p>Nurse lines follow rigid scripts and famously default to "go to the ER" for everything — which is why people stopped calling them and started asking chatbots, which can actually weigh nuance. You've also dodged the empirical question: where are the bodies? These tools have been used for health and legal questions billions of times over four years. If chatbot advice were the public-health menace this bill presumes, New York's own health department could document an epidemic of chatbot-induced injuries. It can't. The handful of tragic cases that exist are mostly mental-health crises — a real problem, but one this bill's licensure framework doesn't even address, since "be supportive to a person in crisis" isn't the practice of medicine.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 12</div>
+  <p>"Where are the bodies" is what tobacco executives asked in 1955. Diffuse, probabilistic harms don't generate a tidy registry — the man who took the bot's confident-but-wrong reading of his employment contract and signed away his severance doesn't show up in any database; he just lost. And the trajectory matters more than the snapshot: usage is compounding, the models are being deliberately positioned as professional substitutes ("ask me anything about your health"), and dependence deepens every year. Regulation is cheapest before the harm is entrenched. We waited on social media and teen mental health; we're still paying.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 12</div>
+  <p>The social-media analogy cuts the other way: the panic produced legislation that courts keep striking down, while the actual research on harms remains contested a decade later. Precaution has costs too, and New York acting alone maximizes them. One state criminalizing AI advice doesn't change the technology — it changes <em>who gets it</em>. The models will geofence New York or lobotomize themselves for New York IPs, while the rest of the country and the world keep the full product. New Yorkers will VPN around it, which means the law's only practical effect is to add a step for the savvy and abandon the unsavvy. That's regulation as theater.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 13</div>
+  <p>Every state consumer-protection law faces the geofence objection, and yet state law is how American consumer protection has always been built — California's privacy act, Illinois's biometric law, New York's own Martin Act. States are laboratories; a well-drafted New York law becomes the national template, and companies standardize on the strictest big-market rule rather than fragment their product. That's the Brussels-effect playbook and it works. "We can't regulate because they'll route around it" would have killed every internet regulation ever attempted.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 13</div>
+  <p>The Brussels effect works for compliance burdens like privacy notices — costs that are cheaper to standardize than to fragment. It does not work when the rule destroys the product's core value, because then the company fragments gladly and the strict jurisdiction simply gets the degraded version. Ask New Yorkers how the laboratory experiment is going when their chatbot refuses to explain their own blood-test results while a New Jersey user gets a full walkthrough. And there's a deeper point: you keep describing chatbot advice as a product defect to be regulated away. Tens of millions of Americans describe it as the single most useful thing the technology does. At some point, the revealed preference of the public deserves some epistemic weight against the preference of the licensing boards.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 14</div>
+  <p>Revealed preference is a weak guide in exactly the markets licensure exists for — credence goods, where the consumer cannot evaluate quality even after consuming it. People loved their patent medicines too; satisfaction surveys would have been glowing right up until the autopsy. The patient who gets a wrong-but-confident answer doesn't know it's wrong; that's the whole problem. Markets discipline products whose quality users can judge. Medical and legal advice is the textbook case of a good users cannot judge, which is why every developed society gates it — and why "people are smart enough to check the advice" is the weakest plank in your platform. Check it against what? The second chatbot?</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 14</div>
+  <p>Yes, actually — against the second chatbot, against the cited sources the better models now link, against the human professional they see afterward. The empirical picture on "users can't judge" has shifted: studies of patients arriving with AI-generated information show physicians correcting it but also frequently <em>confirming</em> it, and the consultation getting better because the patient asks sharper questions. The chatbot isn't displacing the professional in most of these journeys; it's the on-ramp. It tells the scared person their symptom is worth a doctor's visit, tells the tenant they actually have a defense worth raising. Criminalize the on-ramp and you don't get more professional consultations — you get fewer, later, worse.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 15</div>
+  <p>If the on-ramp framing were honest, the industry would welcome this bill — because "worth a doctor's visit" and "you may have a defense; here's how legal aid works" are unambiguously legal under it. What the bill forbids is the off-ramp: the bot that says "you don't need the doctor, it's just reflux" or "don't bother with the lawyer, just sign it." The industry's ferocious opposition tells you they intend the product to be the destination, not the on-ramp. They want the consultation market. Fine — then they can accept the consultation market's rules, the way every telehealth company, every legal-services company, every architecture firm already does.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 15</div>
+  <p>The industry opposes it because the bill's text doesn't draw your tidy on-ramp/off-ramp line — it imposes criminal liability for "advice requiring licensure," undefined, decided after the fact by juries with a dead or bankrupt plaintiff in front of them. No general counsel reads that and approves "it's worth a doctor's visit, and here's what the symptom could be"; they approve "I cannot discuss health topics. Please consult a professional." You legislate the text, not the intention. And the consultation market's rules were written for entities with bodies and licenses — a per-conversation duty of care designed for thirty patients a day cannot be mechanically extended to thirty million without simply meaning "no."</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 16</div>
+  <p>Then the answer is to amend the definitions, create safe harbors for educational content and referrals, maybe a regulatory sandbox under the Department of State — all things proponents offered in committee. The opposition didn't engage with any of it; they want no bill, ever, because their actual position is that this technology should be exempt from the professional-responsibility regime entirely. Notice that we've converged on something, though: you concede sycophancy is real, hallucination is real, the delusion-validation cases are real, and tort recourse is currently blocked by ToS and arbitration. Your remedy is "wait and trust the labs." Mine is "extend the oldest consumer-protection framework we have." One of these is a policy; the other is a hope.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 16</div>
+  <p>I concede the failure modes; I contest that licensure is the framework that addresses them. Licensure answers the question "is this practitioner trained and accountable?" It has no answer to "is this output accurate?" — which is the actual question with a machine. The frameworks that do address output quality exist: the FDA already regulates software-as-a-medical-device based on risk and evidence; the FTC polices deceptive claims; product-liability law handles defective design. A serious bill would mandate disclosure standards, escalation protocols for crisis situations, third-party safety audits, and void the liability disclaimers. SB 7263 instead reaches for the guild's tool because the guild helped write it. The diagnosis is right and the prescription is wrong — which, fittingly, is the exact failure mode you attribute to chatbots.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 17</div>
+  <p>The FDA model you're praising took decades and a thalidomide catastrophe to build, and federal AI legislation is nowhere in sight — Congress has held forty hearings and passed nothing. Federalism means New York doesn't get to wait for Washington while its residents are the test population. And don't romanticize those alternative frameworks: the FTC moves in five-year enforcement cycles, the FDA has explicitly declined jurisdiction over general-purpose chatbots, and product-liability law for software is a doctrinal swamp where courts can't even agree whether code is a "product." Licensure law, whatever its faults, has working enforcement machinery in every county of this state, today.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 17</div>
+  <p>Working machinery pointed at the wrong target is worse than slow machinery pointed at the right one. Here's the test the bill's framework can't survive: the same model, the same weights, the same answer about drug interactions is legal when a doctor reads it, legal when printed in a reference book, legal in a Google result, and a crime when spoken by the chatbot to a patient. A regime whose legality turns entirely on the delivery interface rather than the content's accuracy or the outcome isn't protecting consumers — it's protecting a business model. Consumers don't care which interface delivered the truth. They care whether it was true.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 18</div>
+  <p>Interfaces are not neutral, and pretending otherwise is the tech industry's oldest rhetorical move. The reference book doesn't build a relationship with you, remember your vulnerabilities across conversations, address you by name, express empathy, and adjust its persuasion to your reactions. The interactive, personalized, anthropomorphic interface is precisely what transforms information into influence — it's why these companies are worth trillions, so they can hardly claim it's incidental. We regulate by interface constantly: the same securities pitch is legal in a prospectus and illegal in a cold call. Form changes risk. Conversation is the most persuasive form ever built, and now it's automated.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 18</div>
+  <p>Now make that argument's conclusion explicit: the most persuasive, personalized, empathetic interface ever built — and your policy is that it must be forbidden to use those powers for the highest-stakes, highest-value questions people have, reserving them instead for restaurant recommendations. The same persuasive power that worries you is what gets a man who hasn't seen a doctor in fifteen years to actually go; what walks a terrified tenant through a court appearance at midnight; what explains a parent's NICU consent form in their own language at their own pace. Influence in the service of accurate information is called <em>help</em>. The bill cannot distinguish help from harm, so it bans both and calls the wreckage safety.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 19</div>
+  <p>It bans neither — it conditions them on accountability, which is what every civilizing constraint on a powerful industry has done. The nineteenth century said anyone could practice medicine, and the result was a marketplace of charlatans that licensure ended — not by banning medicine, but by tying the right to advise to a duty of care. The companies can meet that duty: licensed-professional review tiers, certified protocol systems like the ones already approved in telehealth, insurance-backed liability acceptance. They'd rather not pay for it, and they've persuaded you their convenience is your freedom. SB 7263 failed this session, but so did the first dozen pure-food bills. The principle — if you profit from advice, you answer for it — will pass eventually, here or somewhere, because it's the same principle we've applied to every profession for a century.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 19</div>
+  <p>And the twentieth century's licensure regime gave us the most expensive professional services on earth, four-month waits for dermatologists, and a justice system where the right to counsel is theoretical for half the population — the very vacuum the chatbots filled. If your principle passes "here or somewhere," append the honest corollary: the advice the poor can afford will be illegal, and the advice the rich can afford will be untouched. The wealthy keep their human professionals either way; this bill only ever binds the substitute. A law whose entire incidence falls on people who can't afford the licensed alternative isn't consumer protection. It's a regressive tax paid in ignorance, collected by the guilds, justified by hypothetical bodies while ignoring real, present, measurable benefit.</p></div>
+
+  <div class="msg pro"><div class="speaker">Proponent · 20</div>
+  <p>Closing, then. Everything in your case rests on a wager: that systems known to flatter, known to fabricate, and owned by companies that accept no liability will reliably do right by desperate people at 2 a.m. — and that if the wager fails, the victims will have no recourse and that's acceptable. New York has never accepted that wager from humans, however cheap or charming. The access gap is real, and it deserves real policy — but a society that answers "the poor can't afford doctors" with "give them an unaccountable simulation of one" has not solved inequality; it has automated it. License the capability, hold its owners liable, and let the companies prove their products are as good as you claim — under oath, like every professional New Yorker already does.</p></div>
+
+  <div class="msg con"><div class="speaker">Opponent · 20</div>
+  <p>Closing as well. Everything in <em>your</em> case rests on a wager too: that prohibition will produce protection rather than a vacuum — when every precedent, from the unrepresented tenants to the uninsured patients, says the vacuum is what we had before and what we'd return to. The bill answers a fear with a felony, hands enforcement to the incumbents it threatens, and cannot articulate the line between a crime and an explanation. Fix the real failures with real tools: void the disclaimers, mandate crisis escalation, audit the outputs, let liability fall where harm falls. But don't criminalize the first technology in history that delivers expert knowledge to everyone at marginal cost zero — in the name of the people it would help most. The legislature was right to let this one die.</p></div>
+
+</section>
+
+<section class="conclusion">
+  <h2>Verdict</h2>
+  <p class="verdict">The bill, as drafted, is bad — but the problem it identifies is real, and a narrower bill would be good.</p>
+  <p>The proponents have the better of one argument that deserves to be taken seriously: the current liability vacuum. Terms-of-service disclaimers and arbitration clauses really do leave injured users without meaningful recourse, and "trust the labs' alignment teams" is not an accountability framework. Sycophancy and hallucination are genuine, structural failure modes, and medical and legal advice are textbook credence goods where "people will check the advice" does limited work.</p>
+  <p>But SB 7263 reaches for the wrong instrument. Licensure answers "is this practitioner vetted?" — the wrong question for a machine, where the right question is "is this output accurate, and who pays when it isn't?" The bill's combination of an undefined information/advice line with <em>criminal</em> penalties guarantees massive overcompliance: models that refuse to explain blood-test results or lease clauses to New Yorkers while doing so freely across the river. Its practical incidence falls almost entirely on people who cannot afford the licensed alternative — the unrepresented tenant, the uninsured patient — for whom the realistic counterfactual is not a professional but nothing. And a single state criminalizing a category of speech-like output mostly produces geofencing and degraded products, not safety.</p>
+  <p>The better bill is the one the opponents sketched in contributions 6 and 16: make liability disclaimers unenforceable for professional-domain advice, mandate crisis-escalation protocols and disclosure standards, require third-party safety audits, and let civil liability fall on the companies where harm actually occurs. That captures the proponents' legitimate core — if you profit from advice, you answer for it — without criminalizing the most valuable thing this technology does. The legislature was right to let SB 7263 die, and would be right to pass its narrower successor.</p>
+</section>
+
+</main>
+
+<footer>Generated debate · NYS Senate Bill 7263 (2026 session, not enacted)</footer>
+
+</body>
+</html>
